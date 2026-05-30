@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Node.js
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment Variables (contains API keys)
+.env
+.env.local
+.env.*.local
+
+# Database
+*.db
+*.db-journal
+data/
+
+# Vector Database
+data/vector_db/
+
+# Logs
+*.log
+logs/
+
+# Uploads
+data/uploads/
+
+# Test & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.playwright-mcp/
+
+# ML Models (too large for GitHub, use HuggingFace or manual download)
+all-MiniLM-L6-v2/
+bert-base-chinese/
+
+# Project-specific
+backend/data/

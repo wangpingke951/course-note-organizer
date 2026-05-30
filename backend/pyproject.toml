@@ -1,0 +1,66 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+
+[project]
+name = "note-sort-backend"
+version = "0.1.0"
+description = "基于文本分类的课程笔记自动整理系统后端"
+authors = [
+    {name = "后端开发团队", email = "backend-team@example.com"}
+]
+dependencies = [
+    "fastapi==0.104.1",
+    "uvicorn[standard]==0.24.0",
+    "pydantic==2.5.0",
+    "pydantic-settings==2.1.0",
+    "sqlalchemy==2.0.23",
+    "alembic==1.12.1",
+    "lancedb==0.5.0",
+    "transformers==4.35.0",
+    "torch==2.1.0",
+    "torchvision==0.16.0",
+    "tesseract-ocr==5.3.0",
+    "pdf-parse==1.7.1",
+    "mammoth==1.6.0",
+    "node-html-parser==6.1.10",
+    "openai-whisper==20231117",
+    "zhipuai==1.0.0",
+    "iflytek-aiu==1.0.0",
+    "baidu-aip==4.16.0",
+    "openai==1.0.0",
+    "python-multipart==0.0.6",
+    "python-jose[cryptography]==3.3.0",
+    "passlib[bcrypt]==1.7.4",
+    "python-dotenv==1.0.0",
+    "pytest==7.4.3",
+    "pytest-asyncio==0.21.1",
+    "pytest-cov==4.1.0",
+    "httpx==0.25.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "black==23.12.0",
+    "flake8==6.1.0",
+    "mypy==1.7.1",
+]
+
+[tool.black]
+line-length = 88
+target-version = ['py310']
+include = '\.pyi?$'
+extend-exclude = '''
+/(
+  # 排除目录
+  \.eggs
+  | \.git
+  | \.hg
+  | \.mypy_cache
+  | \.tox
+  | \.venv
+  | _build
+  | buck-out
+  | build
+  | dist
+)/
+'''
